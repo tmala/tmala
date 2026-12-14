@@ -64,7 +64,7 @@
             data-testid="lang-progress"
             x="0" 
             y="0"
-            width="143.55" 
+            width="136.95" 
             height="8"
             fill="#41b883"
           />
@@ -72,9 +72,9 @@
           <rect
             mask="url(#rect-mask)" 
             data-testid="lang-progress"
-            x="143.55" 
+            x="136.95" 
             y="0"
-            width="132.77" 
+            width="136.90" 
             height="8"
             fill="#3178c6"
           />
@@ -82,9 +82,9 @@
           <rect
             mask="url(#rect-mask)" 
             data-testid="lang-progress"
-            x="276.32000000000005" 
+            x="273.85" 
             y="0"
-            width="12.43" 
+            width="11.83" 
             height="8"
             fill="#f1e05a"
           />
@@ -92,9 +92,9 @@
           <rect
             mask="url(#rect-mask)" 
             data-testid="lang-progress"
-            x="288.75000000000006" 
+            x="285.68" 
             y="0"
-            width="15.879999999999999" 
+            width="19.52" 
             height="8"
             fill="#e34c26"
           />
@@ -102,9 +102,9 @@
           <rect
             mask="url(#rect-mask)" 
             data-testid="lang-progress"
-            x="294.63000000000005" 
+            x="295.2" 
             y="0"
-            width="15.36" 
+            width="14.809999999999999" 
             height="8"
             fill="#663399"
           />
@@ -113,35 +113,35 @@
     <g transform="translate(0, 25)">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue (47.85%)
+        Vue (45.65%)
       </text>
     </g>
   
     <g transform="translate(150, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript (44.26%)
+        TypeScript (45.63%)
       </text>
     </g>
   
     <g transform="translate(0, 50)">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript (4.14%)
+        JavaScript (3.94%)
       </text>
     </g>
   
     <g transform="translate(150, 50)">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML (1.96%)
+        HTML (3.17%)
       </text>
     </g>
   
     <g transform="translate(0, 75)">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS (1.79%)
+        CSS (1.60%)
       </text>
     </g>
   
